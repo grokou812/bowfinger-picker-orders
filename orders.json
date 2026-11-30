@@ -4007,7 +4007,131 @@
     "Amount Received: $97.95",
     "Balance Due: $0.00"
    ]
+  },
+  {
+   "invoice": "1360349",
+   "customer": "LANCASTER ARCHERY SUPPLY, 21",
+   "date": "11/30/2026",
+   "added": "2026-11-30T10:12:19",
+   "source": "1360349.pdf",
+   "items": [
+    {
+     "part": "4402BL",
+     "desc": "10 inch Ultimate stabilizer",
+     "qty": 4,
+     "check": false
+    },
+    {
+     "part": "35KITL",
+     "desc": "2020 35mm scope, left-hand",
+     "qty": 2,
+     "check": false
+    },
+    {
+     "part": "35KITR",
+     "desc": "2020 35mm scope, right-hand",
+     "qty": 10,
+     "check": false
+    },
+    {
+     "part": "3510",
+     "desc": ".010 pin for 2020 scope",
+     "qty": 4,
+     "check": false
+    },
+    {
+     "part": "35SS",
+     "desc": "Short shade for 35mm scope",
+     "qty": 1,
+     "check": false
+    },
+    {
+     "part": "4261",
+     "desc": "Front mount, 0 degree",
+     "qty": 3,
+     "check": false
+    },
+    {
+     "part": "3029",
+     "desc": "30mm .029 pin",
+     "qty": 4,
+     "check": false
+    },
+    {
+     "part": "4279",
+     "desc": "1 oz tungsten weight",
+     "qty": 8,
+     "check": false
+    },
+    {
+     "part": "6200RH",
+     "desc": "Quiver spacer, right-hand",
+     "qty": 30,
+     "check": false
+    },
+    {
+     "part": "40KITL",
+     "desc": "40mm scope, left-hand",
+     "qty": 2,
+     "check": false
+    },
+    {
+     "part": "40LS",
+     "desc": "40mm long shade",
+     "qty": 2,
+     "check": false
+    },
+    {
+     "part": "40H19",
+     "desc": "H hunting scope",
+     "qty": 3,
+     "check": false
+    },
+    {
+     "part": "5130 ORANGE",
+     "desc": "30mm peep insert, Orange",
+     "qty": 4,
+     "check": false
+    },
+    {
+     "part": "5135 ORANGE",
+     "desc": "35mm peep insert, Orange",
+     "qty": 2,
+     "check": false
+    },
+    {
+     "part": "6020",
+     "desc": "Sight level",
+     "qty": 8,
+     "check": false
+    },
+    {
+     "part": "4256",
+     "desc": "Barkbuster side mount with quick disconnect",
+     "qty": 5,
+     "check": false
+    },
+    {
+     "part": "4272",
+     "desc": "10 oz stack weight, black",
+     "qty": 8,
+     "check": false
+    },
+    {
+     "part": "6002-L-BLACK",
+     "desc": "Left-hand V2 sight",
+     "qty": 5,
+     "check": false
+    },
+    {
+     "part": "6002R-BLACK",
+     "desc": "Right-hand One sight V2",
+     "qty": 24,
+     "check": false
+    }
+   ],
+   "unmatched": []
   }
  ],
- "updated": "2026-11-27T14:29:29"
+ "updated": "2026-11-30T10:12:19"
 }
