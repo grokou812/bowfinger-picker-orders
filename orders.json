@@ -4383,7 +4383,33 @@
     "Amount Received: $43.80",
     "Balance Due: $0.00"
    ]
+  },
+  {
+   "invoice": "SS-561544046",
+   "customer": "Chevy Bailey",
+   "date": "11/30/2026",
+   "added": "2026-12-01T11:16:56",
+   "source": "SS-561544046.pdf",
+   "items": [
+    {
+     "part": "4362",
+     "desc": "FAX 10\" stabilizer",
+     "qty": 1,
+     "check": false
+    },
+    {
+     "part": "4364",
+     "desc": "FAX 15\" stabilizer",
+     "qty": 1,
+     "check": false
+    }
+   ],
+   "unmatched": [
+    "Shipping: $13.95",
+    "Amount Received: $113.56",
+    "Balance Due: $0.00"
+   ]
   }
  ],
- "updated": "2026-12-01T11:13:21"
+ "updated": "2026-12-01T11:16:56"
 }
