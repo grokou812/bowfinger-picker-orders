@@ -4440,7 +4440,31 @@
     "Discount 20%  -$83.97",
     "Shipping  $15.00"
    ]
+  },
+  {
+   "invoice": "1360352",
+   "customer": "ROBERTO CAROSATI",
+   "date": "12/01/2026",
+   "added": "2026-12-01T13:38:37",
+   "source": "1360352.pdf",
+   "items": [
+    {
+     "part": "30THKLB",
+     "desc": "30mm thick lens base",
+     "qty": 1,
+     "check": false
+    },
+    {
+     "part": "5130 YELLOW",
+     "desc": "30mm peep insert, Yellow",
+     "qty": 1,
+     "check": false
+    }
+   ],
+   "unmatched": [
+    "Shipping  $30.00"
+   ]
   }
  ],
- "updated": "2026-12-01T11:51:31"
+ "updated": "2026-12-01T13:38:37"
 }
