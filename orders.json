@@ -4363,7 +4363,27 @@
     "Amount Received: $129.90",
     "Balance Due: $0.00"
    ]
+  },
+  {
+   "invoice": "SS-561544045",
+   "customer": "anthony Marquez",
+   "date": "11/30/2026",
+   "added": "2026-12-01T11:13:21",
+   "source": "SS-561544045.pdf",
+   "items": [
+    {
+     "part": "6011",
+     "desc": "Pin lock clamp only",
+     "qty": 3,
+     "check": false
+    }
+   ],
+   "unmatched": [
+    "Shipping: $13.95",
+    "Amount Received: $43.80",
+    "Balance Due: $0.00"
+   ]
   }
  ],
- "updated": "2026-12-01T11:09:57"
+ "updated": "2026-12-01T11:13:21"
 }
