@@ -4491,7 +4491,61 @@
     "Payment  -$221.32",
     "Balance due  $0.00"
    ]
+  },
+  {
+   "invoice": "1360353",
+   "customer": "SOCIAL CIRCLE ACE",
+   "date": "12/01/2026",
+   "added": "2026-12-01T14:39:58",
+   "source": "1360353.pdf",
+   "items": [
+    {
+     "part": "4201",
+     "desc": "Ultimate quick disconnect, 0 degree",
+     "qty": 6,
+     "check": false
+    },
+    {
+     "part": "4261",
+     "desc": "Front mount, 0 degree",
+     "qty": 2,
+     "check": false
+    },
+    {
+     "part": "4265",
+     "desc": "Front mount, 10 degree down",
+     "qty": 2,
+     "check": false
+    },
+    {
+     "part": "TKIT",
+     "desc": "Tube kit",
+     "qty": 2,
+     "check": false
+    },
+    {
+     "part": "40KITR",
+     "desc": "40mm scope, right-hand",
+     "qty": 2,
+     "check": false
+    },
+    {
+     "part": "4010",
+     "desc": "40mm .010 pin",
+     "qty": 2,
+     "check": false
+    },
+    {
+     "part": "RR40",
+     "desc": "40mm reducer ring",
+     "qty": 3,
+     "check": false
+    }
+   ],
+   "unmatched": [
+    "Shipping  $18.00"
+   ]
   }
  ],
- "updated": "2026-12-01T14:37:16"
+ "updated": "2026-12-01T14:39:58"
 }
