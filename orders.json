@@ -4464,7 +4464,34 @@
    "unmatched": [
     "Shipping  $30.00"
    ]
+  },
+  {
+   "invoice": "1360354",
+   "customer": "Dylan Barran",
+   "date": "12/01/2026",
+   "added": "2026-12-01T14:37:16",
+   "source": "1360354.pdf",
+   "items": [
+    {
+     "part": "4352",
+     "desc": "XCH 15\" stabilizer",
+     "qty": 1,
+     "check": false
+    },
+    {
+     "part": "4354",
+     "desc": "XCH 28\" stabilizer",
+     "qty": 1,
+     "check": false
+    }
+   ],
+   "unmatched": [
+    "Discount 20%  -$51.58",
+    "Shipping  $15.00",
+    "Payment  -$221.32",
+    "Balance due  $0.00"
+   ]
   }
  ],
- "updated": "2026-12-01T13:38:37"
+ "updated": "2026-12-01T14:37:16"
 }
