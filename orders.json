@@ -4545,7 +4545,56 @@
    "unmatched": [
     "Shipping  $18.00"
    ]
+  },
+  {
+   "invoice": "1360356",
+   "customer": "Daniel Morgan, 13 Renehan Place,",
+   "date": "12/02/2026",
+   "added": "2026-12-02T12:10:27",
+   "source": "1360356.pdf",
+   "items": [
+    {
+     "part": "4262",
+     "desc": "Rear mount",
+     "qty": 1,
+     "check": false
+    },
+    {
+     "part": "6030",
+     "desc": "Clamp knob",
+     "qty": 1,
+     "check": false
+    },
+    {
+     "part": "6020",
+     "desc": "Sight level",
+     "qty": 1,
+     "check": false
+    },
+    {
+     "part": "6015",
+     "desc": "String level",
+     "qty": 1,
+     "check": false
+    },
+    {
+     "part": "6060BLK",
+     "desc": "Black sight tape cover",
+     "qty": 2,
+     "check": false
+    },
+    {
+     "part": "6002R-BLACK",
+     "desc": "Right-hand One sight V2",
+     "qty": 1,
+     "check": false
+    }
+   ],
+   "unmatched": [
+    "7.  HAT 3  MEDIA ROOM  HAT - OLIVE/BLACK - PATCH TRUCKER  1  $17.50  $17.50",
+    "Shipping  $105.00"
+   ]
   }
  ],
- "updated": "2026-12-01T14:39:58"
+ "updated": "2026-12-02T12:10:27"
 }
