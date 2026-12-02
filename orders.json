@@ -4594,7 +4594,90 @@
     "7.  HAT 3  MEDIA ROOM  HAT - OLIVE/BLACK - PATCH TRUCKER  1  $17.50  $17.50",
     "Shipping  $105.00"
    ]
+  },
+  {
+   "invoice": "1360357",
+   "customer": "SSA Archery",
+   "date": "12/02/2026",
+   "added": "2026-12-02T12:31:43",
+   "source": "1360357.pdf",
+   "items": [
+    {
+     "part": "30CT6X",
+     "desc": "30mm Doc's Choice Clear Target lens, 6X",
+     "qty": 1,
+     "check": false
+    },
+    {
+     "part": "3529",
+     "desc": ".029 pin for 2020 scope",
+     "qty": 3,
+     "check": false
+    },
+    {
+     "part": "RR35",
+     "desc": "Reducer ring for 35mm scope",
+     "qty": 1,
+     "check": false
+    },
+    {
+     "part": "4262",
+     "desc": "Rear mount",
+     "qty": 5,
+     "check": false
+    },
+    {
+     "part": "35AXIS",
+     "desc": "Third axis tool for 35mm scope",
+     "qty": 1,
+     "check": false
+    },
+    {
+     "part": "SBAX49",
+     "desc": ".490 scope barrel",
+     "qty": 5,
+     "check": false
+    },
+    {
+     "part": "40H19",
+     "desc": "H hunting scope",
+     "qty": 2,
+     "check": false
+    },
+    {
+     "part": "95B LEVEL",
+     "desc": "Level for 35 and 40mm scopes",
+     "qty": 2,
+     "check": false
+    },
+    {
+     "part": "95R LEVEL",
+     "desc": "Level for 35 and 40mm scopes",
+     "qty": 2,
+     "check": false
+    },
+    {
+     "part": "5035 RED",
+     "desc": "35mm scope caps and rings, Red",
+     "qty": 2,
+     "check": false
+    },
+    {
+     "part": "7003R",
+     "desc": "Right-hand H1 sight with scope",
+     "qty": 1,
+     "check": false
+    }
+   ],
+   "unmatched": [
+    "2.  2011  2011  SCHLITE ADAPTER BUSHING 3/8-32;  1  $5.70  $5.70",
+    "3.  2010  2010  SCHLITE ADAPTER BUSHING 1/4-28;  1  $5.70  $5.70",
+    "4.  2002VIOLET  2002VIOLET  SCHLITE SIGHT LIGHT, VIOLET LED;  1  $57.00  $57.00",
+    "5.  2001BLUE  2001BLUE  SCHLITE SIGHT LIGHT, BLUE LED; 8-32  1  $57.00  $57.00",
+    "6.  H015G  H015G  Pin for H Scope .015 green  1  $14.25  $14.25",
+    "7.  H010G  PINS FOR H SCOPE .010 GREEN  1  $14.25  $14.25"
+   ]
   }
  ],
- "updated": "2026-12-02T12:10:27"
+ "updated": "2026-12-02T12:31:43"
 }
