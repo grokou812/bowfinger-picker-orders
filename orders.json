@@ -4677,7 +4677,27 @@
     "6.  H015G  H015G  Pin for H Scope .015 green  1  $14.25  $14.25",
     "7.  H010G  PINS FOR H SCOPE .010 GREEN  1  $14.25  $14.25"
    ]
+  },
+  {
+   "invoice": "1360358",
+   "customer": "BEAR CREEK ARCHERY",
+   "date": "12/02/2026",
+   "added": "2026-12-02T14:35:55",
+   "source": "1360358.pdf",
+   "items": [
+    {
+     "part": "6002-L-BLACK",
+     "desc": "Left-hand V2 sight",
+     "qty": 1,
+     "check": false
+    }
+   ],
+   "unmatched": [
+    "Shipping  $14.00",
+    "Payment  -$396.46",
+    "Balance due  $0.00"
+   ]
   }
  ],
- "updated": "2026-12-02T12:31:43"
+ "updated": "2026-12-02T14:35:55"
 }
